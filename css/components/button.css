@@ -1,0 +1,17 @@
+.btn-blue {
+	background-color: #e07a5f;
+	padding: 22px 40px;
+	border-radius: 0px;
+	color: white;
+	font-family: 'Space Grotesk';
+	font-weight: 500;
+	font-size: 16px;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	border: 1px solid #e07a5f;
+}
+
+.btn-blue:hover {
+	background-color: transparent;
+	color: #e07a5f;
+}
